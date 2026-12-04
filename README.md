@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./img-reame/logo-yadhii.png" width="250"/>
+<img src="./img-reame/yadhi-christmas-logo.png" width="250"/>
 
 # 🌸 Hi, I'm Yadhira
 
