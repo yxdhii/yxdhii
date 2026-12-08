@@ -96,7 +96,7 @@ I enjoy turning ideas into beautiful digital experiences while continuously lear
 
 <div align="center">
 
-<img src="./img-reame/Elysia-anime.gif" width="500"/>
+<img src="./img-reame/Elysia-anime.gif" width="700"/>
 
 **Designed with 🩷 by Yadhira Saavedra**
 
